@@ -78,7 +78,7 @@ const CONFIG = {
     envelopeTo: 'buat sayangku, Aica 💙',
     greeting: 'hai sayangku,',
     paragraphs: [
-      'selamat ulang tahun yang ke-23 yaa sayangku.. semoga di umur yang baru ini kamu diberi kelancaran atas usaha-usaha kamu nanti. semoga tetep sayang terus sama aku, sama kamu keluarga kamu juga yaa.',
+      'selamat ulang tahun yang ke-23 yaa.. semoga di umur yang baru ini kamu diberi kelancaran atas usaha-usaha kamu nanti. semoga tetep sayang terus sama aku, sama kamu keluarga kamu juga yaa.',
       'aku bangga bgt sama kamu bisa sampai ke titik ini, banyak cobaan di tahun sebelumnya tapi kamu bisa laluin itu dengan baik.',
       'maaf ya sayang aku belum bisa nemenin km secara langsung.. goodluck sayangku, i love u so much n miss u so bad.',
     ],
@@ -95,9 +95,9 @@ const CONFIG = {
       {
         id: 'm1',
         photoUrl: '/photos/moment-1.jpg',
-        caption: 'pose andalan dari kecil 💙',
+        caption: 'pose andalan dari kecil 🤏',
         detailCaption:
-          'dari bocil sampe udah 23 tahun gini pose tunjuk pipi km tetep ga berubah yaa, gemes bgt sayangku 💙',
+          'dari bocil sampe udah 23 tahun gini pose tunjuk pipi km tetep ga berubah yaa, gemes bgt sayangku 🤏',
         tilt: -2.5,
         tapeAngle: -4,
       },
@@ -113,18 +113,18 @@ const CONFIG = {
       {
         id: 'm3',
         photoUrl: '/photos/moment-3.jpg',
-        caption: 'kebanggaan aku bgt 🦷',
+        caption: 'kebanggaan aku bgt 🤗',
         detailCaption:
-          'aku selalu bangga bgt liat usaha dan semangat km selama ini.. lancar terus yaa sayangku 💙',
+          'aku selalu bangga bgt liat usaha dan semangat km selama ini.. lancar terus yaa sayangku 🤗',
         tilt: -1.8,
         tapeAngle: 4,
       },
       {
         id: 'm4',
         photoUrl: '/photos/moment-4.jpg',
-        caption: 'lagi manyun aja gemes 😆',
+        caption: 'lagi manyun aja gemes 😙',
         detailCaption:
-          'muka ngambek km aja masih lucu bgt gini, gimana aku ga kangen terus cobaa 😆💙',
+          'muka ngambek km aja masih lucu bgt gini, gimana aku ga kangen terus cobaa 😙',
         tilt: 2.4,
         tapeAngle: -3,
       },
@@ -696,13 +696,12 @@ export default function App() {
                       className="flex-1 py-1.5 cursor-pointer group focus:outline-none"
                     >
                       <span
-                        className={`block h-1 w-full rounded-full transition-all duration-300 ${
-                          isActive
+                        className={`block h-1 w-full rounded-full transition-all duration-300 ${isActive
                             ? 'bg-[#0D47A1] scale-y-125'
                             : isPassed
-                            ? 'bg-[#1565C0]/60'
-                            : 'bg-[#90CAF9]/55 group-hover:bg-[#90CAF9]'
-                        }`}
+                              ? 'bg-[#1565C0]/60'
+                              : 'bg-[#90CAF9]/55 group-hover:bg-[#90CAF9]'
+                          }`}
                       />
                     </button>
                   );
