@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "FF Providence Sans";
+  src: url("/fonts/ff-providence-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "FF Providence Sans";
+  src: url("/fonts/ff-providence-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Canva Sans";
+  src: url("/fonts/canva-sans-regular.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ibarra Real Nova";
+  src: url("/fonts/ibarra-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-marker: "FF Providence Sans", cursive, sans-serif;
+  --font-story: "FF Providence Sans", cursive, sans-serif;
+  --font-hand: "FF Providence Sans", cursive, sans-serif;
+  --font-display: "Ibarra Real Nova", Georgia, serif;
+  --font-sans: "Canva Sans", system-ui, -apple-system, sans-serif;
+
+  --color-ice: #EDF5FC;
+  --color-surface: #FFFFFF;
+  --color-sky-soft: #90CAF9;
+  --color-blue-vivid: #1565C0;
+  --color-navy-deep: #0D47A1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-story);
+    color: #0D47A1;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    background-color: #D4E8FA;
+    background-image: linear-gradient(180deg, #DFEFFD 0%, #C7E1F8 100%);
+    color: #0D47A1;
+    overscroll-behavior-y: none;
+  }
+}
+
+/* Blue-tinted iPhone XR frame shadow (zero #000000) */
+.iphone-xr-shadow {
+  box-shadow:
+    0 28px 70px -12px rgba(13, 71, 161, 0.26),
+    0 0 0 1px rgba(144, 202, 249, 0.7);
+}
+
+/* Clean soft matte editorial paper canvas matching pleasurein.my.id/genz-birhday in ice-blue */
+.paper-canvas {
+  background-color: #EDF5FC;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.78) 0%, transparent 52%),
+    radial-gradient(circle at 84% 86%, rgba(227, 242, 253, 0.9) 0%, transparent 55%);
+}
+
+/* Lined stationery paper for the birthday letter */
+.ruled-paper {
+  background-color: #FFFFFF;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 29px,
+    rgba(144, 202, 249, 0.42) 29px,
+    rgba(144, 202, 249, 0.42) 30px
+  );
+}
+
+/* Reference-style primary button (solid deep blue rounded-[14px], borderless, crisp hand-printed type) */
+.btn-ref-primary {
+  background-color: #0D47A1;
+  color: #EDF5FC;
+  font-family: var(--font-marker);
+  font-weight: 700;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(13, 71, 161, 0.2);
+  transition: background-color 180ms ease, transform 150ms ease;
+}
+.btn-ref-primary:hover {
+  background-color: #1565C0;
+}
+
+.btn-ref-secondary {
+  background-color: #FFFFFF;
+  color: #0D47A1;
+  font-family: var(--font-marker);
+  font-weight: 700;
+  border-radius: 14px;
+  border: 1.5px solid rgba(21, 101, 192, 0.35);
+  box-shadow: 0 6px 16px rgba(13, 71, 161, 0.08);
+  transition: background-color 180ms ease, transform 150ms ease;
+}
+.btn-ref-secondary:hover {
+  background-color: #E3F2FD;
+}
+
+/* Hide scrollbars cleanly inside internal scrollable cards while keeping smooth touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 6s linear infinite;
+}
