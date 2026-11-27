@@ -42,7 +42,7 @@ const CONFIG = {
     cutoutPhotoUrl: '/photos/childhood-cutout.png',
     childhoodPhotoUrl: '/photos/childhood-photo.jpg',
     subtitle:
-      'liat deh dari bocil ini sekarang udah 23 tahun aja.. 💙',
+      'liat deh dari bocil lucu ini sekarang udah 23 tahun aja 💙',
     buttonText: 'Buka Kartu ✨',
   },
 
